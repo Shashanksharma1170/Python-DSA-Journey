@@ -60,3 +60,20 @@ arr2=list(map(int,input("Enter the element of array2").split()))
 
 intersection=set(arr1) & set(arr2)
 print(list(intersection))
+
+
+Q15. Two Sum Problem
+
+Find indices of two elements whose sum equals the target.
+arr=list(map(int,input("Enter the elements:").split()))
+target=int(input("Enter the target."))
+seen={}
+
+for i in range(len(arr)):
+    complement=target-arr[i]
+
+    if complement in seen:
+        print([seen[complement],i])
+        break
+
+    seen[arr[i]]=i
